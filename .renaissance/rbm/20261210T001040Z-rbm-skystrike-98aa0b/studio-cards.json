@@ -8,7 +8,7 @@
   "aimQuote": "Skystrike is built so one person can open a browser page, fly a fighter plane, and shoot down enemy aircraft until their own hull fails.",
   "recommendation": "Have a human attest that purpose sentence, play the page once, and decide whether the remote font and the unused altitude dial are accepted or defects.",
   "strongestObjection": "Nothing in this run played the game, and the README dependency-free claim is contradicted by a Google Fonts import in style.css.",
-  "generatedAt": "2026-12-10T00:17:20Z",
+  "generatedAt": "2026-12-10T00:18:21Z",
   "cards": [
     {
       "id": "rbm-card-1",
@@ -172,15 +172,15 @@
       "color": "violet",
       "badge": "GATES",
       "title": "Sanctum gates, not a four-seat council",
-      "summary": "G0 through G6 passed on the local checkout and the helper inventory. Full-mode seats, separate finished-picture letters, and language experts were not run.",
+      "summary": "G0 through G8 passed for a Sanctum reading of the clean main checkout. Full-mode seats, separate finished-picture letters, and language experts were not run.",
       "bullets": [
         "Mode is sanctum because full mode was not requested.",
         "One reader wrote the seat. That is not four agents.",
-        "G7 and G8 close after the draft PR receipt and the seal."
+        "G8 is draft pull request 1. The seal hashes the ledger and does not attest it."
       ],
       "evidence": [
-        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/gates/G4.md",
-        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/gates/G6.md"
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/09-run-report.md",
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/gates/G8.md"
       ]
     },
     {
