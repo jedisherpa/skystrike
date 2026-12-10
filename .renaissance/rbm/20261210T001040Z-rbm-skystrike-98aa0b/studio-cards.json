@@ -1,0 +1,219 @@
+{
+  "runId": "20261210T001040Z-rbm-skystrike-98aa0b",
+  "stage": "rbm",
+  "repo": "jedisherpa/skystrike",
+  "skillVersion": "1.1.0",
+  "title": "Skystrike is already a browser dogfight",
+  "subtitle": "Five static files mostly agree on a one-player arcade flight game, with two sharp mismatches and no play test.",
+  "aimQuote": "Skystrike is built so one person can open a browser page, fly a fighter plane, and shoot down enemy aircraft until their own hull fails.",
+  "recommendation": "Have a human attest that purpose sentence, play the page once, and decide whether the remote font and the unused altitude dial are accepted or defects.",
+  "strongestObjection": "Nothing in this run played the game, and the README dependency-free claim is contradicted by a Google Fonts import in style.css.",
+  "generatedAt": "2026-12-10T00:17:20Z",
+  "cards": [
+    {
+      "id": "rbm-card-1",
+      "section": "overview",
+      "color": "green",
+      "badge": "AIM",
+      "title": "One page, one pilot, one hull",
+      "summary": "The README, the start screen, and game.js describe the same job: fly a fighter, shoot other aircraft, and lose when the hull hits zero.",
+      "bullets": [
+        "README line 3 states the arcade purpose.",
+        "index.html titles the page Skystrike \u2014 Arcade Air Combat and offers START ENGINE.",
+        "game.js ends the round when player health reaches 0."
+      ],
+      "evidence": [
+        "README.md",
+        "index.html",
+        "game.js"
+      ]
+    },
+    {
+      "id": "rbm-card-2",
+      "section": "findings",
+      "color": "green",
+      "badge": "LOOP",
+      "title": "The fight is already in the tree",
+      "summary": "The inventory found five files and a complete declared coverage. Movement, firing, enemy spawn, score, pickups, and both overlays are present in source.",
+      "bullets": [
+        "Controls in the README match the key and mouse listeners in game.js.",
+        "Kills add score. A pickup restores 25 hull.",
+        "Enemy pressure rises with elapsed time, including elites after 45 seconds."
+      ],
+      "evidence": [
+        "README.md",
+        "game.js",
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/02-inventory.md"
+      ]
+    },
+    {
+      "id": "rbm-card-3",
+      "section": "findings",
+      "color": "red",
+      "badge": "SPLIT",
+      "title": "Dependency-free is not what the paint file does",
+      "summary": "The README says the game is dependency-free. style.css line 1 imports Barlow Condensed and IBM Plex Mono from fonts.googleapis.com.",
+      "bullets": [
+        "There is still no package.json and no npm dependency list.",
+        "The font stack also names Impact as a local fallback.",
+        "Whether that fallback paints offline was not tested."
+      ],
+      "evidence": [
+        "README.md",
+        "style.css"
+      ]
+    },
+    {
+      "id": "rbm-card-4",
+      "section": "risks",
+      "color": "red",
+      "badge": "DIALS",
+      "title": "Some instruments do not fly the plane",
+      "summary": "Altitude is shown and updated, and the hit checks do not read it. Boost changes speed and is never drawn. The round has no win state and no saved score.",
+      "bullets": [
+        "Speed on the HUD is a scaled figure, not raw velocity.",
+        "A ram destroys an enemy without the bullet-kill score path.",
+        "game.js has no pause, mute, touch listeners, or localStorage."
+      ],
+      "evidence": [
+        "game.js",
+        "index.html"
+      ]
+    },
+    {
+      "id": "rbm-card-5",
+      "section": "risks",
+      "color": "red",
+      "badge": "UNPLAYED",
+      "title": "Source agreement is not a played round",
+      "summary": "This run did not open a browser, serve the folder, or execute tests. There is no test file in the tree to run.",
+      "bullets": [
+        "The homepage https://skystrike-cyan.vercel.app was not fetched.",
+        "No vercel.json is in the five-file tree.",
+        ".gitignore contains only .vercel."
+      ],
+      "evidence": [
+        "README.md",
+        ".gitignore",
+        "game.js"
+      ]
+    },
+    {
+      "id": "rbm-card-6",
+      "section": "choices",
+      "color": "amber",
+      "badge": "ATTEST",
+      "title": "A human still has to say the aim is true",
+      "summary": "The purpose sentence is an agent draft. Agents do not ratify. Changing it later needs a new ledger attempt, not a quiet edit.",
+      "bullets": [
+        "Accept, edit, or reject the sentence in 12-aim.md.",
+        "Editing the aim is a fresh linked run.",
+        "This draft pull request is not a merge grant."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/12-aim.md"
+      ]
+    },
+    {
+      "id": "rbm-card-7",
+      "section": "choices",
+      "color": "amber",
+      "badge": "FORK",
+      "title": "Two choices sit on the human gate",
+      "summary": "Decide whether the Google Fonts import is an accepted exception or a defect, and whether altitude and boost are flavor or unfinished instruments.",
+      "bullets": [
+        "Saved scores, pause, mute, and touch are optional polish, not a missing game.",
+        "A win condition was not promised by a separate design doc. None exists.",
+        "No license file is present if distribution matters."
+      ],
+      "evidence": [
+        "style.css",
+        "game.js",
+        "README.md"
+      ]
+    },
+    {
+      "id": "rbm-card-8",
+      "section": "plan",
+      "color": "blue",
+      "badge": "DONE",
+      "title": "Finish this page, do not replace it",
+      "summary": "When it is done, the same index.html still opens, the words match the fight, and a person has actually played a round.",
+      "bullets": [
+        "Keep the canvas loop, overlays, and repair pickups.",
+        "Reconcile the font sentence with style.css.",
+        "Show boost or write down that it stays hidden."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/14-when-done.md",
+        "index.html"
+      ]
+    },
+    {
+      "id": "rbm-card-9",
+      "section": "handoff",
+      "color": "blue",
+      "badge": "NEXT",
+      "title": "Smallest next move is a human yes",
+      "summary": "Read the canon and the child story, attest or correct the aim, then play the page once before any product change.",
+      "bullets": [
+        "Do not merge this research branch as a feature.",
+        "Do not treat the helper language table as a rewrite target.",
+        "Product source was not modified in this run."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/08-canon.md",
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/08b-story.md"
+      ]
+    },
+    {
+      "id": "rbm-card-10",
+      "section": "handoff",
+      "color": "violet",
+      "badge": "GATES",
+      "title": "Sanctum gates, not a four-seat council",
+      "summary": "G0 through G6 passed on the local checkout and the helper inventory. Full-mode seats, separate finished-picture letters, and language experts were not run.",
+      "bullets": [
+        "Mode is sanctum because full mode was not requested.",
+        "One reader wrote the seat. That is not four agents.",
+        "G7 and G8 close after the draft PR receipt and the seal."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/gates/G4.md",
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/gates/G6.md"
+      ]
+    },
+    {
+      "id": "rbm-card-11",
+      "section": "risks",
+      "color": "violet",
+      "badge": "SEAL",
+      "title": "The fingerprint is not a signature",
+      "summary": "Inventory coverage is complete with declared exclusions. The content fingerprint hashes included bytes and omissions. A later ledger seal only detects ordinary file changes.",
+      "bullets": [
+        "Fingerprint 802d8490c36cd0114ab135761508b3261f8aa2b0736131569a5752a3d0ab1a54.",
+        "Pinned commit 859de126fe7be2b25ac2bac33918abb3ec217f23.",
+        "The helper omitted .git and did not evaluate .gitignore."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/02-inventory.md"
+      ]
+    },
+    {
+      "id": "rbm-card-12",
+      "section": "choices",
+      "color": "violet",
+      "badge": "GATE",
+      "title": "Stop here for a person",
+      "summary": "The draft research PR is the porch. It does not ratify the aim, merge to main, or deploy the game.",
+      "bullets": [
+        "Humans attest. Agents do not ratify.",
+        "Reuse across two different repositories was not evidenced.",
+        "Open choices stay listed in the handoff after seal."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T001040Z-rbm-skystrike-98aa0b/roman-bridge-runs/20261210T001341299749Z-skystrike-5b1161a2/evidence-index.md"
+      ]
+    }
+  ]
+}

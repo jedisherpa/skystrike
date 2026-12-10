@@ -1,0 +1,162 @@
+{
+  "bytes_read": 29078,
+  "coverage": "complete_with_declared_exclusions",
+  "entries_seen": 6,
+  "entrypoints": [
+    "README.md"
+  ],
+  "errors": [],
+  "files": [
+    {
+      "binary": false,
+      "bytes": 8,
+      "family": null,
+      "language": null,
+      "lines": 1,
+      "path": ".gitignore",
+      "sha256": "56537ebe03160a28fdb6e59ae18f408d6f8aba609df73c45917c9358fd3bad52"
+    },
+    {
+      "binary": false,
+      "bytes": 573,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 25,
+      "path": "README.md",
+      "sha256": "0481d9caaf8c7c2b31957bf08771f7f1d7b15ba913acd2e3d1f733c56f0c32d9"
+    },
+    {
+      "binary": false,
+      "bytes": 17815,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 425,
+      "path": "game.js",
+      "sha256": "9ca29c106c6908947dd0312a97f39b02b572230c1e6f0ea0599728d87233d60c"
+    },
+    {
+      "binary": false,
+      "bytes": 2850,
+      "family": "markup",
+      "language": "HTML",
+      "lines": 74,
+      "path": "index.html",
+      "sha256": "d56d72b14755f345448f908afb1e8718bae3530ff6387fb7b33113af842f5a80"
+    },
+    {
+      "binary": false,
+      "bytes": 7832,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 328,
+      "path": "style.css",
+      "sha256": "ed2cb47f4c5ec0e568a2fd61fffe85071365d988335187023be7b2ddf68bb3dc"
+    }
+  ],
+  "fingerprint_scope": "included regular-file bytes, relative names, exclusions, errors, and policy; not a Git commit",
+  "git_ref_verified": false,
+  "languages": [
+    {
+      "expert_eligible": false,
+      "family": "markup",
+      "file_count": 1,
+      "lines": 328,
+      "loc_band": "m",
+      "name": "CSS",
+      "role": "support",
+      "sample_paths": [
+        "style.css"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "markup",
+      "file_count": 1,
+      "lines": 74,
+      "loc_band": "s",
+      "name": "HTML",
+      "role": "support",
+      "sample_paths": [
+        "index.html"
+      ]
+    },
+    {
+      "expert_eligible": true,
+      "family": "code",
+      "file_count": 1,
+      "lines": 425,
+      "loc_band": "m",
+      "name": "JavaScript",
+      "role": "product",
+      "sample_paths": [
+        "game.js"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "prose",
+      "file_count": 1,
+      "lines": 25,
+      "loc_band": "xs",
+      "name": "Markdown",
+      "role": "support",
+      "sample_paths": [
+        "README.md"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "path": ".git",
+      "reason": "metadata_vendor_or_generated_directory"
+    }
+  ],
+  "policy": {
+    "classification": "filename/extension/shebang heuristic; expert eligibility requires domain review",
+    "credential_name_filter_is_secret_scanner": false,
+    "excluded_directories": [
+      ".aws",
+      ".azure",
+      ".cache",
+      ".git",
+      ".gnupg",
+      ".gradle",
+      ".idea",
+      ".kube",
+      ".next",
+      ".nuxt",
+      ".pnpm-store",
+      ".secrets",
+      ".ssh",
+      ".tox",
+      ".turbo",
+      ".venv",
+      ".vscode",
+      ".yarn",
+      "Carthage",
+      "Pods",
+      "__pycache__",
+      "bower_components",
+      "build",
+      "coverage",
+      "dist",
+      "generated",
+      "node_modules",
+      "out",
+      "secrets",
+      "target",
+      "third_party",
+      "vendor",
+      "venv"
+    ],
+    "gitignore_evaluated": false,
+    "links_followed": false,
+    "max_entries": 50000,
+    "max_file_bytes": 4194304,
+    "max_total_bytes": 134217728
+  },
+  "schema_version": "1.1.0",
+  "scope": ".",
+  "snapshot_fingerprint_sha256": "802d8490c36cd0114ab135761508b3261f8aa2b0736131569a5752a3d0ab1a54",
+  "source_kind": "bounded-local-snapshot"
+}
